@@ -621,12 +621,6 @@ if active_view == "chat":
             if picked and not prompt:
                 prompt = SUGGESTIONS[picked]
 
-            st.space("medium")
-            st.caption(
-                "Asisten Kebun Pintar · RAG (ChromaDB) + MCP (SQLite) · Groq API",
-                text_alignment="center",
-            )
-
         if prompt:
             hero_slot.empty()
     else:
