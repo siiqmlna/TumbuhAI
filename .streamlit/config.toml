@@ -1,0 +1,58 @@
+# Tema gelap-teal bergaya Perplexity untuk Asisten Kebun Pintar (TumbuhAI)
+
+[theme]
+base = "dark"
+primaryColor = "#138496"
+backgroundColor = "#191A1A"
+secondaryBackgroundColor = "#202222"
+codeBackgroundColor = "#1F2223"
+textColor = "#F3F4F6"
+codeTextColor = "#E2E8F0"
+linkColor = "#20B8CD"
+borderColor = "#2E3030"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "12px"
+buttonRadius = "10px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "0.85rem"
+headingFontSizes = ["30px", "24px", "18px", "16px", "14px", "13px"]
+headingFontWeights = [600, 600, 600, 600, 500, 500]
+linkUnderline = false
+paddingTop = "1.5rem"
+paddingBottom = "2.5rem"
+greenColor = "#2DD4BF"
+blueColor = "#20B8CD"
+orangeColor = "#F59E0B"
+redColor = "#F87171"
+yellowColor = "#FACC15"
+violetColor = "#A78BFA"
+grayColor = "#8E9296"
+chartCategoricalColors = [
+    "#20B8CD",
+    "#2DD4BF",
+    "#F59E0B",
+    "#A78BFA",
+    "#F87171",
+    "#38BDF8",
+    "#94A3B8",
+]
+dataframeBorderColor = "#2E3030"
+dataframeHeaderBackgroundColor = "#202222"
+dataframeHeaderTextColor = "#F3F4F6"
+
+[theme.sidebar]
+backgroundColor = "#121314"
+secondaryBackgroundColor = "#1C1E1F"
+codeBackgroundColor = "#1C1E1F"
+textColor = "#E5E7EB"
+codeTextColor = "#E5E7EB"
+borderColor = "#27292A"
+primaryColor = "#138496"
+linkColor = "#20B8CD"
+paddingTop = "1rem"
+paddingBottom = "1.5rem"

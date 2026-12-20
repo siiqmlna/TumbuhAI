@@ -1,0 +1,32 @@
+# Secret dan konfigurasi lokal
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Data yang dibuat ulang oleh skrip / riwayat sesi lokal
+data/chroma/
+data/kebun.db
+data/chat_history.json
+
+# Cache model dan Streamlit
+.cache/
+.streamlit/secrets.toml
+
+# Editor dan OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Log dan folder agent lokal
+streamlit_log.txt
+*.log
+.agents/
+.claude/
