@@ -95,19 +95,6 @@ python tests/test_rag.py   # uji pencarian RAG: pertanyaan relevan dan di luar t
 python tests/test_ui.py    # uji headless UI Streamlit (layar utama, multi-sesi, & isolasi sesi cloud)
 ```
 
-### Deploy ke Streamlit Community Cloud (Opsional)
-
-Jika ingin membagikan demo online lewat Streamlit Community Cloud:
-
-1. Push proyek ini ke repository GitHub **Public**.
-2. Di https://share.streamlit.io, pilih repo, branch `main`, dan atur **Main file path** ke `src/app.py`.
-3. Pada **Advanced settings → Secrets**, isi:
-   ```toml
-   GROQ_API_KEY = "MASUKKAN_API_KEY_GROQ_ANDA"
-   GROQ_MODEL = "openai/gpt-oss-20b"
-   ```
-4. Database `data/kebun.db` dan indeks RAG dibangun otomatis saat aplikasi pertama kali dibuka, dan riwayat chat otomatis diisolasi per sesi browser (tidak saling terlihat antar pengguna).
-
 ## Data dummy
 
 | ID | Tanaman | Keterangan |
