@@ -1,5 +1,7 @@
 # TumbuhAI — Asisten Kebun Pintar
 
+LINK APLIKASI (Jika ingin langsung mencoba tanpa setup) : https://tumbuhai-kebun.streamlit.app/
+
 Aplikasi chat AI untuk **perawatan dan penyiraman tanaman**. Aplikasi ini memakai jalur gabungan **RAG + MCP**:
 
 - **RAG**: mencari panduan perawatan tanaman di dokumen Markdown. Embedding `paraphrase-multilingual-MiniLM-L12-v2` (di-*cache* di memori, mendukung Bahasa Indonesia), vector store ChromaDB, dan pencarian hibrida (kemiripan vektor + filter kata kunci termasuk istilah singkat seperti `NPK`, `POC`, `pH`, `EC`).
